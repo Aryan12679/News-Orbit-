@@ -16,3 +16,6 @@ venv/
 *.key
 *.p12
 *.pfx
+*.egg-info/
+docs/build/
+.DS_Store
